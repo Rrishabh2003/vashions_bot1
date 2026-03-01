@@ -1,0 +1,51 @@
+Virtual Try-On – Professional Chatbot Questions
+What is your Virtual Try-On solution?
+Our Virtual Try-On solution allows jewellery brands to enable customers to digitally try necklaces, earrings, and other jewellery in real-time using their mobile camera or uploaded image. It enhances customer confidence and boosts online sales.
+How does the virtual try-on work?
+It uses AI and augmented reality technology to map jewellery designs accurately onto the customer's face or neck through live camera or image upload, providing a realistic try-on experience
+Can it be integrated with my website?
+Our solution support:
+WordPress
+Shopify
+React
+Angular
+We provide API and APK based integration.
+
+What are your pricing plans?
+We offer flexible plans:
+Monthly   - INR 5,000 / month
+Quarterly - INR 10,000 /month
+Yearly    -INR 30,000 / month
+Pricing depends on monthly usage and features required. Please contact our sales team for a customized quote.
+
+Do you store customer images?
+Customer privacy is our priority. Images are either processed in real-time without storage or stored securely with encryption based on client requirements. Our system follows strict data security protocols.
+
+Do you provide technical support?
+Yes. We provide:
+Setup assistance
+Integration support
+Ongoing technical maintenance
+Priority support for enterprise clients
+How long does integration takes?
+
+What do you need from us ?
+High-quality jewellery product images
+Website access or developer support
+Branding details (logo, theme preference)
+
+Does it work on mobile devices?
+Yes, our Virtual Try-On works seamlessly on Android, iOS, tablets, and desktops.
+
+How will this help my jewellery business?
+Increase conversion rate
+Reduce product returns
+Improve customer engagement
+Build brand trust
+Enhance online shopping experience
+
+Can we see a demo before purchasing ?
+Yes, we offer live demos to help you understand the experience and features before making a decision.
+
+Can the try-on experience be customized with our branding?
+Yes, we offer white-label customization options under Professional and Enterprise plans.

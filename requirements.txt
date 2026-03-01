@@ -1,0 +1,10 @@
+streamlit
+sentence-transformers
+faiss-cpu
+groq
+python-dotenv
+langchain-text-splitters
+numpy
+fastapi
+uvicorn
+python-docx
